@@ -77,7 +77,7 @@ export default function Booking() {
                     Appointment requested
                   </h3>
                   <p className="mt-3 max-w-sm text-slate">
-                    Thanks {form.name || "there"} — we have pencilled in{" "}
+                    Thanks {form.name || "there"} - we have pencilled in{" "}
                     <b className="text-ink">{service}</b> on{" "}
                     <b className="text-ink">{date}</b> at{" "}
                     <b className="text-ink">{slot}</b>. Ref{" "}

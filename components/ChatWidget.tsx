@@ -44,7 +44,7 @@ export default function ChatWidget() {
     } catch {
       setMessages((m) => [
         ...m,
-        { role: "assistant", content: "Sorry — I had trouble connecting. Please call (020) 7946 0000 and we'll help right away." },
+        { role: "assistant", content: "Sorry - I had trouble connecting. Please call (020) 7946 0000 and we'll help right away." },
       ]);
     } finally {
       setTyping(false);

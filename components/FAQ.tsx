@@ -5,11 +5,11 @@ import { Plus, Minus } from "lucide-react";
 import Reveal from "./Reveal";
 
 const faqs = [
-  { q: "Will my treatment hurt?", a: "We go out of our way to keep things comfortable — modern numbing, gentle technique, and sedation options for anxious patients. Most people are surprised how little they feel." },
+  { q: "Will my treatment hurt?", a: "We go out of our way to keep things comfortable - modern numbing, gentle technique, and sedation options for anxious patients. Most people are surprised how little they feel." },
   { q: "Do you take my insurance?", a: "We work with most major providers and handle the paperwork for you. Bring your details to your first visit and we'll check your cover before any treatment." },
   { q: "What happens at my first visit?", a: "A relaxed chat about your goals, a full check-up and digital scans, then a clear plan with costs up front. No surprises, no pressure." },
   { q: "Do you see children?", a: "Absolutely. Our paediatric team makes first visits fun and calm, building habits that last a lifetime." },
-  { q: "I'm in pain right now — can I be seen today?", a: "We keep same-week emergency slots for pain, swelling, chips and knocked-out teeth. Call us or use the chat and we'll fit you in as fast as we can." },
+  { q: "I'm in pain right now - can I be seen today?", a: "We keep same-week emergency slots for pain, swelling, chips and knocked-out teeth. Call us or use the chat and we'll fit you in as fast as we can." },
 ];
 
 export default function FAQ() {

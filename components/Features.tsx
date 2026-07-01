@@ -3,7 +3,7 @@ import { HeartHandshake, Cpu, Wallet, Clock, Moon, ShieldCheck } from "lucide-re
 
 const feats = [
   { icon: HeartHandshake, title: "Anxiety-friendly", desc: "Sedation options, calm rooms and a team that never rushes you." },
-  { icon: Cpu, title: "Latest technology", desc: "Digital scans and same-day crowns — less waiting, more comfort." },
+  { icon: Cpu, title: "Latest technology", desc: "Digital scans and same-day crowns - less waiting, more comfort." },
   { icon: Wallet, title: "Transparent pricing", desc: "Clear quotes up front and interest-free payment plans." },
   { icon: Clock, title: "Flexible hours", desc: "Early mornings, late evenings and Saturday appointments." },
   { icon: Moon, title: "Emergency access", desc: "Same-week urgent slots so you're never left in pain." },
